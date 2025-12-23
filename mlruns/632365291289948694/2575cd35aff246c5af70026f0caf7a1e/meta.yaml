@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Membangun_model/mlruns/632365291289948694/2575cd35aff246c5af70026f0caf7a1e/artifacts
+end_time: 1766475739112
+entry_point_name: ''
+experiment_id: '632365291289948694'
+lifecycle_stage: active
+run_id: 2575cd35aff246c5af70026f0caf7a1e
+run_name: kindly-pig-362
+run_uuid: 2575cd35aff246c5af70026f0caf7a1e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766475731917
+status: 3
+tags: []
+user_id: ACER

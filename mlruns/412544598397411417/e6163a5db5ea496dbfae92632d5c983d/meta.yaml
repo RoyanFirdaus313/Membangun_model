@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Membangun_model/mlruns/412544598397411417/e6163a5db5ea496dbfae92632d5c983d/artifacts
+end_time: 1766475407951
+entry_point_name: ''
+experiment_id: '412544598397411417'
+lifecycle_stage: active
+run_id: e6163a5db5ea496dbfae92632d5c983d
+run_name: respected-penguin-21
+run_uuid: e6163a5db5ea496dbfae92632d5c983d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766475380929
+status: 3
+tags: []
+user_id: ACER
